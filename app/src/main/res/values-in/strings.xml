@@ -1,0 +1,28 @@
+<resources>
+    <string name="low_battery_title">🪫 BATERAI LEMAH</string>
+    <string name="low_battery_message">Baterai tersisa %1$d%%.\nPasang casan &amp; isi minimal sampai %2$d%%.</string>
+    <string name="under_target_title">⚠️ PENGISIAN BELUM %1$d%%</string>
+    <string name="under_target_message">Baterai baru %1$d%%.\nJangan dilepas dulu, cas minimal sampai %2$d%%.</string>
+    <string name="lock_badge">⚡ SEDANG MENGISI DAYA</string>
+    <string name="lock_message">Perangkat sedang dicas.\nLepas casan untuk menggunakan perangkat.</string>
+    <string name="lock_target_badge">⏳ TARGET PENGISIAN: %1$d%%</string>
+    <string name="lock_target_message">Tunggu sampai baterai mencapai %1$d%%.\nLayar akan berubah hijau saat boleh dilepas.</string>
+    <string name="lock_target_reached_badge">✅ TARGET %1$d%% TERCAPAI</string>
+    <string name="lock_target_reached_message">Baterai sudah mencapai %1$d%%!\nLepas casan untuk menggunakan perangkat.</string>
+    <string name="target_progress_label">Target %1$d%%</string>
+    <string name="setup_title">Konfigurasi PowerGuard</string>
+    <string name="permission_request">PowerGuard membutuhkan izin "Muncul di atas aplikasi lain" untuk mengunci layar saat dicas, baterai lemah, atau dicabut sebelum target cas tercapai.</string>
+    <string name="grant_overlay_button">Berikan Izin Overlay</string>
+    <string name="notif_perm_title">Izin Notifikasi</string>
+    <string name="notif_perm_message">Izinkan notifikasi agar layanan latar belakang PowerGuard tetap aktif dengan andal.</string>
+    <string name="grant_notif_button">Izinkan Notifikasi</string>
+    <string name="battery_opt_title">Optimasi Baterai</string>
+    <string name="battery_opt_message">Agar PowerGuard tidak dimatikan sistem di latar belakang, kecualikan aplikasi dari optimasi baterai.</string>
+    <string name="disable_battery_opt_button">Matikan Optimasi Baterai</string>
+    <string name="status_active_title" formatted="false">PowerGuard Aktif (≤20% | +20% → 80%)</string>
+    <string name="status_active_message">Baterai saat ini: %1$d%%\nKunci saat dicas, saat ≤ 20%% (s.d. 50%%), dan saat dicolok di bawah 80%% hingga min(80%%, awal + 20%%).</string>
+    <string name="status_active_message_with_target">Baterai saat ini: %1$d%% • Target aktif: %2$d%%\nWajib cas hingga mencapai %2$d%% sebelum dilepas.</string>
+    <string name="notif_channel_name">Layanan PowerGuard</string>
+    <string name="notif_title">PowerGuard Aktif</string>
+    <string name="notif_message" formatted="false">Menjaga keamanan cas, batas 20% &amp; target anti-yo-yo (s.d. 80%).</string>
+</resources>

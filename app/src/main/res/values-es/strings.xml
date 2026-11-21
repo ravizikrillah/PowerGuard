@@ -1,0 +1,28 @@
+<resources>
+    <string name="low_battery_title">🪫 BATERÍA BAJA</string>
+    <string name="low_battery_message">Batería restante: %1$d%%.\nConecta el cargador y carga al menos hasta el %2$d%%.</string>
+    <string name="under_target_title">⚠️ CARGA MENOR AL %1$d%%</string>
+    <string name="under_target_message">La batería está en %1$d%%.\nNo desconectes aún, carga al menos hasta el %2$d%%.</string>
+    <string name="lock_badge">⚡ CARGANDO DISPOSITIVO</string>
+    <string name="lock_message">El dispositivo se está cargando.\nDesconecta el cargador para usarlo.</string>
+    <string name="lock_target_badge">⏳ OBJETIVO DE CARGA: %1$d%%</string>
+    <string name="lock_target_message">Espera hasta alcanzar el %1$d%%.\nLa pantalla se pondrá verde cuando puedas desconectar.</string>
+    <string name="lock_target_reached_badge">✅ OBJETIVO %1$d%% ALCANZADO</string>
+    <string name="lock_target_reached_message">¡La batería alcanzó el %1$d%%!\nDesconecta el cargador para usarlo.</string>
+    <string name="target_progress_label">Objetivo %1$d%%</string>
+    <string name="setup_title">Configuración de PowerGuard</string>
+    <string name="permission_request">PowerGuard necesita el permiso "Mostrar sobre otras apps" para bloquear la pantalla al cargar, con batería baja o al desconectar antes del objetivo.</string>
+    <string name="grant_overlay_button">Conceder Permiso</string>
+    <string name="notif_perm_title">Permiso de Notificaciones</string>
+    <string name="notif_perm_message">Permite notificaciones para que PowerGuard funcione de forma estable en segundo plano.</string>
+    <string name="grant_notif_button">Permitir Notificaciones</string>
+    <string name="battery_opt_title">Optimización de Batería</string>
+    <string name="battery_opt_message">Para mantener activo PowerGuard en segundo plano, excluye la app de la optimización de batería.</string>
+    <string name="disable_battery_opt_button">Desactivar Optimización</string>
+    <string name="status_active_title" formatted="false">PowerGuard Activo (≤20% | +20% → 80%)</string>
+    <string name="status_active_message">Batería actual: %1$d%%\nBloquea al cargar, al ≤ 20%% (hasta 50%%) y al conectar bajo 80%% hasta min(80%%, inicio + 20%%).</string>
+    <string name="status_active_message_with_target">Batería actual: %1$d%% • Objetivo activo: %2$d%%\nSigue cargando hasta el %2$d%% para desbloquear.</string>
+    <string name="notif_channel_name">Servicio PowerGuard</string>
+    <string name="notif_title">PowerGuard Activo</string>
+    <string name="notif_message" formatted="false">Protegiendo carga segura, mínimo 20% y objetivos dinámicos (hasta 80%).</string>
+</resources>

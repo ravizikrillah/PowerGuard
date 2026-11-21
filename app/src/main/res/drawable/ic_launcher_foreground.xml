@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Traffic-light outer halo arc (Emerald) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,22A32,32 0,1 1,22 54A32,32 0,0 1,54 22Z"
+        android:strokeWidth="4.5"
+        android:strokeColor="#00C853" />
+    <!-- Protective Shield -->
+    <path
+        android:fillColor="#16261E"
+        android:pathData="M54,31L72,38.5V54C72,66.2 64.2,75.8 54,79.5C43.8,75.8 36,66.2 36,54V38.5L54,31Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#B2FF59" />
+    <!-- Amber/Gold Lightning Bolt -->
+    <path
+        android:fillColor="#FFD740"
+        android:pathData="M56.5,39L45.5,56H53.5L51.5,70L62.5,52.5H54.5L56.5,39Z" />
+</vector>

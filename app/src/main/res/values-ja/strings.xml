@@ -1,0 +1,28 @@
+<resources>
+    <string name="low_battery_title">🪫 バッテリー残量低下</string>
+    <string name="low_battery_message">バッテリー残量は %1$d%% です。\n充電器を接続し、%2$d%% 以上まで充電してください。</string>
+    <string name="under_target_title">⚠️ %1$d%% 未満です</string>
+    <string name="under_target_message">現在 %1$d%% です。\n外さずに %2$d%% 以上になるまで充電を続けてください。</string>
+    <string name="lock_badge">⚡ 充電中</string>
+    <string name="lock_message">現在充電中です。\n端末を使用するには充電器を外してください。</string>
+    <string name="lock_target_badge">⏳ 充電目標: %1$d%%</string>
+    <string name="lock_target_message">%1$d%% に達するまでそのままお待ちください。\n画面が緑に変わったら外せます。</string>
+    <string name="lock_target_reached_badge">✅ 目標 %1$d%% 達成</string>
+    <string name="lock_target_reached_message">%1$d%% に達しました！\n端末を使用するには充電器を外してください。</string>
+    <string name="target_progress_label">目標 %1$d%%</string>
+    <string name="setup_title">PowerGuard 初期設定</string>
+    <string name="permission_request">充電中・低残量時・目標未達での抜去時に画面をロックするには「他のアプリの上に重ねて表示」権限が必要です。</string>
+    <string name="grant_overlay_button">オーバーレイ権限を許可</string>
+    <string name="notif_perm_title">通知の権限</string>
+    <string name="notif_perm_message">PowerGuard のバックグラウンド監視を安定稼働させるため通知を許可してください。</string>
+    <string name="grant_notif_button">通知を許可</string>
+    <string name="battery_opt_title">バッテリー最適化</string>
+    <string name="battery_opt_message">バックグラウンド監視を維持するため、バッテリー最適化の対象外に設定してください。</string>
+    <string name="disable_battery_opt_button">バッテリー最適化を無効化</string>
+    <string name="status_active_title" formatted="false">PowerGuard 有効 (≤20% | +20% → 80%)</string>
+    <string name="status_active_message">現在の残量: %1$d%%\n充電中、20%%以下（50%%まで）、80%%未満の充電開始時に min(80%%, 開始+20%%) まで保護します。</string>
+    <string name="status_active_message_with_target">現在の残量: %1$d%% ・ 目標: %2$d%%\n解除するには %2$d%% まで充電を続けてください。</string>
+    <string name="notif_channel_name">PowerGuard サービス</string>
+    <string name="notif_title">PowerGuard 有効</string>
+    <string name="notif_message" formatted="false">充電安全・最低20%・動的充電目標（最大80%）を保護中。</string>
+</resources>

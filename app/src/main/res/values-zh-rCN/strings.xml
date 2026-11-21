@@ -1,0 +1,28 @@
+<resources>
+    <string name="low_battery_title">🪫 电量过低</string>
+    <string name="low_battery_message">当前电量仅剩 %1$d%%。\n请连接充电器并至少充电至 %2$d%%。</string>
+    <string name="under_target_title">⚠️ 尚未充至 %1$d%%</string>
+    <string name="under_target_message">当前电量为 %1$d%%。\n请勿拔下充电器，需至少充至 %2$d%%。</string>
+    <string name="lock_badge">⚡ 正在充电</string>
+    <string name="lock_message">设备正在充电中。\n请拔下充电器后再使用设备。</string>
+    <string name="lock_target_badge">⏳ 充电目标：%1$d%%</string>
+    <string name="lock_target_message">请等待电量充至 %1$d%%。\n屏幕变为绿色后即可拔下充电器。</string>
+    <string name="lock_target_reached_badge">✅ 已达目标 %1$d%%</string>
+    <string name="lock_target_reached_message">电量已达到 %1$d%%！\n请拔下充电器后再使用设备。</string>
+    <string name="target_progress_label">目标 %1$d%%</string>
+    <string name="setup_title">PowerGuard 设置</string>
+    <string name="permission_request">需要授予“显示在其他应用上层”权限，以便在充电中、低电量或未达目标提前拔电时锁定屏幕。</string>
+    <string name="grant_overlay_button">授予悬浮窗权限</string>
+    <string name="notif_perm_title">通知权限</string>
+    <string name="notif_perm_message">请允许通知权限，以确保 PowerGuard 在后台持续稳定运行。</string>
+    <string name="grant_notif_button">允许通知</string>
+    <string name="battery_opt_title">电池优化</string>
+    <string name="battery_opt_message">为防止后台保护服务被系统关闭，请将本应用设为忽略电池优化。</string>
+    <string name="disable_battery_opt_button">关闭电池优化</string>
+    <string name="status_active_title" formatted="false">PowerGuard 已启用 (≤20% | +20% → 80%)</string>
+    <string name="status_active_message">当前电量：%1$d%%\n充电时自动锁屏，≤ 20%% 须充至 50%%，低于 80%% 接入须充至 min(80%%, 初始+20%%)。</string>
+    <string name="status_active_message_with_target">当前电量：%1$d%% • 当前目标：%2$d%%\n充至 %2$d%% 后即可正常解锁使用。</string>
+    <string name="notif_channel_name">PowerGuard 服务</string>
+    <string name="notif_title">PowerGuard 运行中</string>
+    <string name="notif_message" formatted="false">正在守护充电安全、20% 下限及动态充电目标（最高 80%）。</string>
+</resources>

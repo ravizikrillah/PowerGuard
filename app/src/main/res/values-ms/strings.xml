@@ -1,0 +1,28 @@
+<resources>
+    <string name="low_battery_title">🪫 BATERI LEMAH</string>
+    <string name="low_battery_message">Baki bateri %1$d%%.\nSambungkan pengecas &amp; cas sekurang-kurangnya hingga %2$d%%.</string>
+    <string name="under_target_title">⚠️ PENGECASAN BELUM %1$d%%</string>
+    <string name="under_target_message">Bateri baru %1$d%%.\nJangan tanggalkan dahulu, cas sekurang-kurangnya hingga %2$d%%.</string>
+    <string name="lock_badge">⚡ SEDANG MENGECAS</string>
+    <string name="lock_message">Peranti sedang dicas.\nTanggalkan pengecas untuk menggunakan peranti.</string>
+    <string name="lock_target_badge">⏳ SASARAN CAS: %1$d%%</string>
+    <string name="lock_target_message">Tunggu sehingga bateri mencapai %1$d%%.\nSkrin akan bertukar hijau apabila sedia ditanggalkan.</string>
+    <string name="lock_target_reached_badge">✅ SASARAN %1$d%% DICAPAI</string>
+    <string name="lock_target_reached_message">Bateri telah mencapai %1$d%%!\nTanggalkan pengecas untuk menggunakan peranti.</string>
+    <string name="target_progress_label">Sasaran %1$d%%</string>
+    <string name="setup_title">Tetapan PowerGuard</string>
+    <string name="permission_request">PowerGuard memerlukan kebenaran "Papar di atas aplikasi lain" untuk mengunci skrin semasa mengecas, bateri lemah, atau sebelum sasaran dicapai.</string>
+    <string name="grant_overlay_button">Beri Kebenaran Tindanan</string>
+    <string name="notif_perm_title">Kebenaran Pemberitahuan</string>
+    <string name="notif_perm_message">Benarkan pemberitahuan supaya PowerGuard kekal aktif di latar belakang.</string>
+    <string name="grant_notif_button">Benarkan Pemberitahuan</string>
+    <string name="battery_opt_title">Pengoptimuman Bateri</string>
+    <string name="battery_opt_message">Supaya PowerGuard tidak berhenti automatik, kecualikan aplikasi ini daripada pengoptimuman bateri.</string>
+    <string name="disable_battery_opt_button">Matikan Pengoptimuman Bateri</string>
+    <string name="status_active_title" formatted="false">PowerGuard Aktif (≤20% | +20% → 80%)</string>
+    <string name="status_active_message">Bateri semasa: %1$d%%\nKunci semasa mengecas, pada ≤ 20%% (hingga 50%%), dan apabila dicas di bawah 80%% hingga min(80%%, mula + 20%%).</string>
+    <string name="status_active_message_with_target">Bateri semasa: %1$d%% • Sasaran aktif: %2$d%%\nTeruskan mengecas sehingga %2$d%% sebelum ditanggalkan.</string>
+    <string name="notif_channel_name">Perkhidmatan PowerGuard</string>
+    <string name="notif_title">PowerGuard Aktif</string>
+    <string name="notif_message" formatted="false">Menjaga keselamatan cas, had 20% &amp; sasaran dinamik (hingga 80%).</string>
+</resources>

@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name" translatable="false">PowerGuard</string>
+    <string name="low_battery_title">🪫 LOW BATTERY</string>
+    <string name="low_battery_message">Battery remaining: %1$d%%.\nPlug in the charger &amp; charge to at least %2$d%%.</string>
+    <string name="under_target_title">⚠️ BELOW %1$d%% TARGET</string>
+    <string name="under_target_message">Battery is only at %1$d%%.\nKeep charging until it reaches at least %2$d%%.</string>
+    <string name="lock_badge">⚡ CHARGING IN PROGRESS</string>
+    <string name="lock_message">Device is currently charging.\nUnplug the charger to use this device.</string>
+    <string name="lock_target_badge">⏳ CHARGE TARGET: %1$d%%</string>
+    <string name="lock_target_message">Wait until battery reaches %1$d%%.\nThe screen will turn green when ready to unplug.</string>
+    <string name="lock_target_reached_badge">✅ TARGET %1$d%% REACHED</string>
+    <string name="lock_target_reached_message">Battery reached %1$d%%!\nUnplug the charger to use this device.</string>
+    <string name="target_progress_label">Target %1$d%%</string>
+    <string name="setup_title">PowerGuard Setup</string>
+    <string name="permission_request">PowerGuard needs "Display over other apps" permission to lock the screen while charging, at low battery, or before a charge target is met.</string>
+    <string name="grant_overlay_button">Grant Overlay Permission</string>
+    <string name="notif_perm_title">Notification Permission</string>
+    <string name="notif_perm_message">Allow notifications so PowerGuard can stay active reliably in the background.</string>
+    <string name="grant_notif_button">Allow Notifications</string>
+    <string name="battery_opt_title">Battery Optimization</string>
+    <string name="battery_opt_message">To prevent PowerGuard from stopping in the background, please exclude this app from battery optimization.</string>
+    <string name="disable_battery_opt_button">Disable Battery Optimization</string>
+    <string name="status_active_title" formatted="false">PowerGuard Active (≤20% | +20% → 80%)</string>
+    <string name="status_active_message">Current battery: %1$d%%\nLocks while charging, at ≤ 20%% (to 50%%), and on any plug-in under 80%% until reaching min(80%%, start + 20%%).</string>
+    <string name="status_active_message_with_target">Current battery: %1$d%% • Active target: %2$d%%\nKeep charging until %2$d%% is reached to unlock cleanly.</string>
+    <string name="notif_channel_name">PowerGuard Service</string>
+    <string name="notif_title">PowerGuard Active</string>
+    <string name="notif_message" formatted="false">Guarding charging safety, ≥20% floor &amp; anti-yo-yo targets (up to 80%).</string>
+</resources>

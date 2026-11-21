@@ -1,0 +1,28 @@
+<resources>
+    <string name="low_battery_title">🪫 배터리 부족</string>
+    <string name="low_battery_message">배터리가 %1$d%% 남았습니다.\n충전기를 연결하여 최소 %2$d%%까지 충전해 주세요.</string>
+    <string name="under_target_title">⚠️ %1$d%% 미만 충전됨</string>
+    <string name="under_target_message">현재 배터리가 %1$d%%입니다.\n분리하지 말고 최소 %2$d%%까지 계속 충전해 주세요.</string>
+    <string name="lock_badge">⚡ 충전 중</string>
+    <string name="lock_message">기기가 충전 중입니다.\n기기를 사용하려면 충전기를 분리해 주세요.</string>
+    <string name="lock_target_badge">⏳ 충전 목표: %1$d%%</string>
+    <string name="lock_target_message">배터리가 %1$d%%에 도달할 때까지 기다려 주세요.\n화면이 초록색으로 바뀌면 분리할 수 있습니다.</string>
+    <string name="lock_target_reached_badge">✅ 목표 %1$d%% 달성</string>
+    <string name="lock_target_reached_message">배터리가 %1$d%%에 도달했습니다!\n기기를 사용하려면 충전기를 분리해 주세요.</string>
+    <string name="target_progress_label">목표 %1$d%%</string>
+    <string name="setup_title">PowerGuard 설정</string>
+    <string name="permission_request">충전 중, 배터리 부족 또는 목표 충전량 전 분리 시 화면을 잠그려면 "다른 앱 위에 표시" 권한이 필요합니다.</string>
+    <string name="grant_overlay_button">오버레이 권한 허용</string>
+    <string name="notif_perm_title">알림 권한</string>
+    <string name="notif_perm_message">PowerGuard가 백그라운드에서 안정적으로 동작하도록 알림을 허용해 주세요.</string>
+    <string name="grant_notif_button">알림 허용</string>
+    <string name="battery_opt_title">배터리 최적화</string>
+    <string name="battery_opt_message">백그라운드 감지가 중단되지 않도록 배터리 최적화에서 제외해 주세요.</string>
+    <string name="disable_battery_opt_button">배터리 최적화 해제</string>
+    <string name="status_active_title" formatted="false">PowerGuard 활성화됨 (≤20% | +20% → 80%)</string>
+    <string name="status_active_message">현재 배터리: %1$d%%\n충전 중, 20%% 이하(50%%까지), 80%% 미만 충전 시작 시 min(80%%, 시작+20%%)까지 보호합니다.</string>
+    <string name="status_active_message_with_target">현재 배터리: %1$d%% • 현재 목표: %2$d%%\n%2$d%%까지 충전하면 잠금이 해제됩니다.</string>
+    <string name="notif_channel_name">PowerGuard 서비스</string>
+    <string name="notif_title">PowerGuard 실행 중</string>
+    <string name="notif_message" formatted="false">충전 안전, 최소 20% 및 동적 충전 목표(최대 80%) 보호 중.</string>
+</resources>

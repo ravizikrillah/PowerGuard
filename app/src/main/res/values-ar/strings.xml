@@ -1,0 +1,28 @@
+<resources>
+    <string name="low_battery_title">🪫 البطارية منخفضة</string>
+    <string name="low_battery_message">البطارية المتبقية %1$d%%.\nيرجى توصيل الشاحن والشحن حتى %2$d%% على الأقل.</string>
+    <string name="under_target_title">⚠️ لم يصل الشحن إلى %1$d%%</string>
+    <string name="under_target_message">البطارية حالياً %1$d%% فقط.\nلا تفصل الشاحن قبل الوصول إلى %2$d%% على الأقل.</string>
+    <string name="lock_badge">⚡ جاري الشحن</string>
+    <string name="lock_message">الجهاز قيد الشحن حالياً.\nافصل الشاحن لاستخدام الجهاز.</string>
+    <string name="lock_target_badge">⏳ هدف الشحن: %1$d%%</string>
+    <string name="lock_target_message">انتظر حتى تصل البطارية إلى %1$d%%.\nستتحول الشاشة إلى الأخضر عند الجاهزية للفصل.</string>
+    <string name="lock_target_reached_badge">✅ تم الوصول إلى %1$d%%</string>
+    <string name="lock_target_reached_message">وصلت البطارية إلى %1$d%%!\nافصل الشاحن لاستخدام الجهاز.</string>
+    <string name="target_progress_label">الهدف %1$d%%</string>
+    <string name="setup_title">إعداد PowerGuard</string>
+    <string name="permission_request">يحتاج PowerGuard إلى إذن "الظهور فوق التطبيقات الأخرى" لقفل الشاشة أثناء الشحن أو انخفاض البطارية أو الفصل المبكر.</string>
+    <string name="grant_overlay_button">منح إذن الظهور</string>
+    <string name="notif_perm_title">إذن الإشعارات</string>
+    <string name="notif_perm_message">اسمح بالإشعارات ليواصل PowerGuard العمل بثبات في الخلفية.</string>
+    <string name="grant_notif_button">السماح بالإشعارات</string>
+    <string name="battery_opt_title">تحسين البطارية</string>
+    <string name="battery_opt_message">لضمان استمرار مراقبة PowerGuard في الخلفية، يرجى استثناء التطبيق من تحسين البطارية.</string>
+    <string name="disable_battery_opt_button">إيقاف تحسين البطارية</string>
+    <string name="status_active_title" formatted="false">PowerGuard نشط (≤20% | +20% ← 80%)</string>
+    <string name="status_active_message">البطارية الحالية: %1$d%%\nقفل أثناء الشحن، وعند ≤ 20%% (حتى 50%%)، وعند الشحن تحت 80%% حتى min(80%%, البداية + 20%%).</string>
+    <string name="status_active_message_with_target">البطارية الحالية: %1$d%% • الهدف النشط: %2$d%%\nاستمر في الشحن حتى %2$d%% لفتح الجهاز.</string>
+    <string name="notif_channel_name">خدمة PowerGuard</string>
+    <string name="notif_title">PowerGuard نشط</string>
+    <string name="notif_message" formatted="false">حماية أمان الشحن وحد 20% وأهداف الشحن الديناميكية (حتى 80%).</string>
+</resources>
